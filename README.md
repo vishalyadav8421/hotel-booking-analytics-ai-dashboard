@@ -1,5 +1,5 @@
 # 🏨 Hotel Revenue Analysis & AI Prediction Suites 
-**Project for Travclan Business Analyst Intern Assessment**
+**Project for Travclan Business Analyst Intern Assessments**
 
 ---
 
